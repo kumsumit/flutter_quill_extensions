@@ -142,7 +142,7 @@ class ImageVideoUtils {
       return null;
     }
 
-    return onImagePickCallback(File(pickedFile.path));
+    return onImagePickCallback(File((pickedFile as FileSystemXFile).path));
   }
 
   static Future<String?> _pickImageDesktop(
@@ -194,7 +194,7 @@ class ImageVideoUtils {
       return null;
     }
 
-    return onVideoPickCallback(File(pickedFile.path));
+    return onVideoPickCallback(File((pickedFile as FileSystemXFile).path));
   }
 
   static Future<String?> _pickVideoDesktop(
